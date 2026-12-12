@@ -1,0 +1,57 @@
+
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.dll
+*.so
+
+# Intermediate compilation files
+*.i
+*.s
+*.asm
+
+# Debug files
+*.pdb
+*.ilk
+*.dSYM/
+core
+core.*
+
+# IDE - VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# Code::Blocks
+*.cbp
+*.depend
+*.layout
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build directories
+build/
+dist/
+bin/
+obj/
+
+# Backup files
+*~
+*.bak
+*.swp
