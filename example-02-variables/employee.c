@@ -3,14 +3,25 @@
 
 int main() {
 
+    // 1. Declare and initialize variables
     int employeeId = 101;
-    int age = 40;
+    int employeeAge = 40;
+    double employeeSalary = 85000.50;
+    char employeeGrade = 'A';
+    char employeeName[] = "Premendra";
 
-    // Declare salary
-    // Declare grade
-    // Declare employee name
+    // 2. Print employee details
+    printf("================================\n");
+    printf("       EMPLOYEE DETAILS\n");
+    printf("================================\n");
 
-    // Print all employee details
+    printf("Employee ID     : %d\n", employeeId);
+    printf("Employee Name   : %s\n", employeeName);
+    printf("Employee Age    : %d\n", employeeAge);
+    printf("Employee Salary : %.2f\n", employeeSalary);
+    printf("Employee Grade  : %c\n", employeeGrade);
+
+    printf("================================\n");
 
     return 0;
 }
